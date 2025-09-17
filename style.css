@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.card {
+    width: 315px;
+    height: 184px;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    border-radius: 30px;
+    padding: 30px;
+}
+
+.top {
+
+    display: flex;
+    justify-content: space-between;
+
+}
+
+h5 {
+    color: white;
+    font-size: 30px;
+}
+
+.bottom {
+    margin-top: 100px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+p {
+    margin-bottom: 9px;
+    color: white;
+}
